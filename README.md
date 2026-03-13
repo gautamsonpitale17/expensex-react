@@ -1,6 +1,6 @@
 ExpenseX is a modern, responsive expense tracker that helps you monitor your spending and manage budgets efficiently. Track daily expenses, set monthly limits, and visualize your finances with interactive charts.  
 
-Live Demo: (https://your-live-link-here.vercel.app/)
+Live Demo: (https://expense-x-react.vercel.app/)
 
 ![ExpenseX Demo](./src/assets/ExpenseX-Screenshot.png) 
 
@@ -12,7 +12,7 @@ Features:
 - Responsive and modern UI
 
 Installation:
-git clone https://github.com/gautam-sonpitale/expensex-react  
+git clone https://github.com/gautamsonpitale17/expensex-react.git  
 cd expensex-react  
 npm install  
 npm run dev
